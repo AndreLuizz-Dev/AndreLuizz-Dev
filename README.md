@@ -1,19 +1,57 @@
-# André Luiz Nunes Barbosa
+#  André Luiz Nunes Barbosa
 
-Supervisor de TI | Automação | Dados | Dashboards
+Supervisor de Tecnologia da Informação  
+Automação de Processos • Dados • Dashboards • Infraestrutura
 
+---
 
-<!--
-**AndreLuizz-Dev/AndreLuizz-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##  Sobre mim
 
-Here are some ideas to get you started:
+Profissional de Tecnologia da Informação com sólida experiência em **infraestrutura, automação de processos, análise de dados e desenvolvimento de soluções corporativas**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atuo como **Supervisor de TI**, focado em aumentar a eficiência operacional, integrar sistemas e transformar dados em informações estratégicas para apoio à tomada de decisão.
+
+Tenho forte atuação com **Python, SQL e visualização de dados**, além de experiência prática em ambientes Windows e Linux.
+
+---
+
+##  Tecnologias & Ferramentas
+
+### Linguagens & Dados
+- Python (Flask, FastAPI, Pandas)
+- SQL (PostgreSQL, SQL Server, MySQL)
+
+### Visualização & BI
+- Power BI  
+- Plotly • Dash • Streamlit
+
+### Infraestrutura & Sistemas
+- Windows Server
+- Linux
+- Automação de rotinas e processos internos
+
+---
+
+## 📊 Principais Projetos & Atividades
+
+- 📈 Sistemas de cálculo de **custo médio ponderado**, com integração entre SQL Server e PostgreSQL  
+- 🧠 Desenvolvimento de **chats especializados** para suporte em SQL e Python  
+- 📊 Dashboards interativos para acompanhamento de **produção, projetos e indicadores operacionais**  
+- ⚙️ Automação de processos internos para redução de erros manuais e ganho de produtividade  
+
+---
+
+## 📈 GitHub Stats
+
+![André GitHub stats](https://github-readme-stats.vercel.app/api?username=AndreLuizz-Dev&show_icons=true&theme=default)
+
+---
+
+## 📫 Contato
+
+- 📧 Email: **ti@douraglass.ind.br**
+- 💼 GitHub: [github.com/AndreLuizz-Dev](https://github.com/AndreLuizz-Dev)
+
+---
+
+⭐ *Perfil focado em soluções práticas, automação inteligente e uso estratégico de dados.*
